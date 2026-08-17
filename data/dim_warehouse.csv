@@ -1,0 +1,6 @@
+warehouse_key,warehouse_name,region,country,capacity_units
+WH-01,Newark Distribution Center,North America,United States,50000
+WH-02,Dallas Fulfillment Hub,North America,United States,65000
+WH-03,Manchester Depot,Europe,United Kingdom,30000
+WH-04,Rotterdam Logistics Center,Europe,Netherlands,42000
+WH-05,Singapore Regional Hub,APAC,Singapore,28000

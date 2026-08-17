@@ -1,0 +1,81 @@
+product_key,product_name,product_line,product_subcategory,unit_cost,unit_price
+1000,Tents Item 1,Outdoor Gear,Tents,115.52,286.1
+1001,Tents Item 2,Outdoor Gear,Tents,141.42,236.21
+1002,Tents Item 3,Outdoor Gear,Tents,59.63,145.99
+1003,Tents Item 4,Outdoor Gear,Tents,8.91,21.25
+1004,Tents Item 5,Outdoor Gear,Tents,145.1,284.62
+1005,Tents Item 6,Outdoor Gear,Tents,60.12,104.25
+1006,Tents Item 7,Outdoor Gear,Tents,51.84,100.26
+1007,Tents Item 8,Outdoor Gear,Tents,94.78,195.64
+1008,Backpacks Item 1,Outdoor Gear,Backpacks,179.23,421.4
+1009,Backpacks Item 2,Outdoor Gear,Backpacks,115.01,297.5
+1010,Backpacks Item 3,Outdoor Gear,Backpacks,45.03,71.7
+1011,Backpacks Item 4,Outdoor Gear,Backpacks,113.36,164.68
+1012,Backpacks Item 5,Outdoor Gear,Backpacks,14.14,28.53
+1013,Backpacks Item 6,Outdoor Gear,Backpacks,88.19,220.53
+1014,Backpacks Item 7,Outdoor Gear,Backpacks,116.23,234.43
+1015,Backpacks Item 8,Outdoor Gear,Backpacks,93.46,158.6
+1016,Footwear Item 1,Outdoor Gear,Footwear,10.03,16.36
+1017,Footwear Item 2,Outdoor Gear,Footwear,127.03,208.42
+1018,Footwear Item 3,Outdoor Gear,Footwear,71.56,100.5
+1019,Footwear Item 4,Outdoor Gear,Footwear,150.77,239.02
+1020,Footwear Item 5,Outdoor Gear,Footwear,54.03,132.72
+1021,Footwear Item 6,Outdoor Gear,Footwear,95.68,231.22
+1022,Footwear Item 7,Outdoor Gear,Footwear,118.03,270.3
+1023,Footwear Item 8,Outdoor Gear,Footwear,23.74,48.65
+1024,Cookware Item 1,Outdoor Gear,Cookware,95.34,233.16
+1025,Cookware Item 2,Outdoor Gear,Cookware,70.14,148.54
+1026,Cookware Item 3,Outdoor Gear,Cookware,18.19,33.93
+1027,Cookware Item 4,Outdoor Gear,Cookware,63.56,100.44
+1028,Cookware Item 5,Outdoor Gear,Cookware,148.41,275.35
+1029,Cookware Item 6,Outdoor Gear,Cookware,176.34,371.72
+1030,Cookware Item 7,Outdoor Gear,Cookware,112.07,242.7
+1031,Cookware Item 8,Outdoor Gear,Cookware,124.35,196.59
+1032,Cardio Equipment Item 1,Home Fitness,Cardio Equipment,83.73,141.29
+1033,Cardio Equipment Item 2,Home Fitness,Cardio Equipment,77.23,117.08
+1034,Cardio Equipment Item 3,Home Fitness,Cardio Equipment,174.47,289.27
+1035,Cardio Equipment Item 4,Home Fitness,Cardio Equipment,123.54,217.49
+1036,Cardio Equipment Item 5,Home Fitness,Cardio Equipment,158.34,347.5
+1037,Cardio Equipment Item 6,Home Fitness,Cardio Equipment,30.64,73.97
+1038,Cardio Equipment Item 7,Home Fitness,Cardio Equipment,170.53,423.72
+1039,Cardio Equipment Item 8,Home Fitness,Cardio Equipment,105.99,166.89
+1040,Strength Equipment Item 1,Home Fitness,Strength Equipment,41.1,103.3
+1041,Strength Equipment Item 2,Home Fitness,Strength Equipment,103.0,166.52
+1042,Strength Equipment Item 3,Home Fitness,Strength Equipment,160.06,347.31
+1043,Strength Equipment Item 4,Home Fitness,Strength Equipment,105.99,196.25
+1044,Strength Equipment Item 5,Home Fitness,Strength Equipment,78.68,132.76
+1045,Strength Equipment Item 6,Home Fitness,Strength Equipment,14.55,35.67
+1046,Strength Equipment Item 7,Home Fitness,Strength Equipment,88.45,181.96
+1047,Strength Equipment Item 8,Home Fitness,Strength Equipment,63.41,145.94
+1048,Yoga & Recovery Item 1,Home Fitness,Yoga & Recovery,12.33,22.77
+1049,Yoga & Recovery Item 2,Home Fitness,Yoga & Recovery,13.22,20.46
+1050,Yoga & Recovery Item 3,Home Fitness,Yoga & Recovery,174.35,381.71
+1051,Yoga & Recovery Item 4,Home Fitness,Yoga & Recovery,81.65,165.63
+1052,Yoga & Recovery Item 5,Home Fitness,Yoga & Recovery,158.12,286.68
+1053,Yoga & Recovery Item 6,Home Fitness,Yoga & Recovery,109.53,243.2
+1054,Yoga & Recovery Item 7,Home Fitness,Yoga & Recovery,69.13,139.84
+1055,Yoga & Recovery Item 8,Home Fitness,Yoga & Recovery,139.62,347.8
+1056,Wearables Item 1,Smart Devices,Wearables,33.98,85.63
+1057,Wearables Item 2,Smart Devices,Wearables,8.89,20.48
+1058,Wearables Item 3,Smart Devices,Wearables,147.41,230.57
+1059,Wearables Item 4,Smart Devices,Wearables,80.05,190.38
+1060,Wearables Item 5,Smart Devices,Wearables,10.45,22.51
+1061,Wearables Item 6,Smart Devices,Wearables,144.4,291.05
+1062,Wearables Item 7,Smart Devices,Wearables,132.85,222.09
+1063,Wearables Item 8,Smart Devices,Wearables,42.15,77.38
+1064,Smart Home Item 1,Smart Devices,Smart Home,38.86,70.54
+1065,Smart Home Item 2,Smart Devices,Smart Home,171.08,357.21
+1066,Smart Home Item 3,Smart Devices,Smart Home,66.49,114.75
+1067,Smart Home Item 4,Smart Devices,Smart Home,171.75,332.06
+1068,Smart Home Item 5,Smart Devices,Smart Home,176.63,356.55
+1069,Smart Home Item 6,Smart Devices,Smart Home,97.64,241.74
+1070,Smart Home Item 7,Smart Devices,Smart Home,135.76,284.66
+1071,Smart Home Item 8,Smart Devices,Smart Home,81.38,199.69
+1072,Audio Item 1,Smart Devices,Audio,78.8,197.58
+1073,Audio Item 2,Smart Devices,Audio,19.82,37.98
+1074,Audio Item 3,Smart Devices,Audio,97.36,247.4
+1075,Audio Item 4,Smart Devices,Audio,51.17,121.13
+1076,Audio Item 5,Smart Devices,Audio,124.35,281.09
+1077,Audio Item 6,Smart Devices,Audio,116.3,298.41
+1078,Audio Item 7,Smart Devices,Audio,65.22,122.48
+1079,Audio Item 8,Smart Devices,Audio,42.9,62.67

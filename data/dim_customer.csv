@@ -1,0 +1,401 @@
+customer_key,customer_segment,region
+1,Direct-to-Consumer,APAC
+2,Retail Partner,North America
+3,Retail Partner,North America
+4,Retail Partner,Europe
+5,Direct-to-Consumer,APAC
+6,Direct-to-Consumer,Europe
+7,Retail Partner,North America
+8,Direct-to-Consumer,North America
+9,Retail Partner,APAC
+10,Retail Partner,North America
+11,Marketplace,APAC
+12,Marketplace,Europe
+13,Marketplace,North America
+14,Direct-to-Consumer,North America
+15,Direct-to-Consumer,North America
+16,Direct-to-Consumer,Europe
+17,Direct-to-Consumer,Europe
+18,Direct-to-Consumer,Europe
+19,Direct-to-Consumer,North America
+20,Marketplace,Europe
+21,Retail Partner,Europe
+22,Retail Partner,North America
+23,Retail Partner,North America
+24,Retail Partner,APAC
+25,Marketplace,North America
+26,Direct-to-Consumer,North America
+27,Direct-to-Consumer,Europe
+28,Retail Partner,North America
+29,Marketplace,Europe
+30,Direct-to-Consumer,Europe
+31,Marketplace,North America
+32,Retail Partner,Europe
+33,Retail Partner,North America
+34,Retail Partner,Europe
+35,Retail Partner,APAC
+36,Direct-to-Consumer,Europe
+37,Marketplace,APAC
+38,Direct-to-Consumer,North America
+39,Retail Partner,North America
+40,Retail Partner,APAC
+41,Direct-to-Consumer,North America
+42,Direct-to-Consumer,Europe
+43,Direct-to-Consumer,North America
+44,Direct-to-Consumer,Europe
+45,Retail Partner,North America
+46,Direct-to-Consumer,Europe
+47,Direct-to-Consumer,North America
+48,Direct-to-Consumer,North America
+49,Direct-to-Consumer,Europe
+50,Retail Partner,North America
+51,Direct-to-Consumer,Europe
+52,Direct-to-Consumer,North America
+53,Direct-to-Consumer,North America
+54,Marketplace,North America
+55,Direct-to-Consumer,APAC
+56,Retail Partner,North America
+57,Direct-to-Consumer,APAC
+58,Direct-to-Consumer,Europe
+59,Direct-to-Consumer,Europe
+60,Retail Partner,APAC
+61,Retail Partner,North America
+62,Direct-to-Consumer,Europe
+63,Retail Partner,North America
+64,Direct-to-Consumer,Europe
+65,Retail Partner,APAC
+66,Direct-to-Consumer,North America
+67,Retail Partner,Europe
+68,Retail Partner,APAC
+69,Marketplace,APAC
+70,Retail Partner,North America
+71,Retail Partner,North America
+72,Retail Partner,Europe
+73,Retail Partner,North America
+74,Direct-to-Consumer,North America
+75,Direct-to-Consumer,APAC
+76,Direct-to-Consumer,North America
+77,Direct-to-Consumer,Europe
+78,Direct-to-Consumer,APAC
+79,Marketplace,North America
+80,Direct-to-Consumer,Europe
+81,Marketplace,North America
+82,Retail Partner,APAC
+83,Marketplace,North America
+84,Direct-to-Consumer,APAC
+85,Direct-to-Consumer,North America
+86,Retail Partner,North America
+87,Retail Partner,North America
+88,Marketplace,North America
+89,Retail Partner,North America
+90,Direct-to-Consumer,North America
+91,Direct-to-Consumer,North America
+92,Retail Partner,North America
+93,Direct-to-Consumer,APAC
+94,Marketplace,APAC
+95,Direct-to-Consumer,North America
+96,Direct-to-Consumer,North America
+97,Direct-to-Consumer,Europe
+98,Direct-to-Consumer,North America
+99,Marketplace,North America
+100,Direct-to-Consumer,Europe
+101,Direct-to-Consumer,Europe
+102,Direct-to-Consumer,Europe
+103,Retail Partner,Europe
+104,Direct-to-Consumer,Europe
+105,Marketplace,North America
+106,Direct-to-Consumer,North America
+107,Marketplace,APAC
+108,Direct-to-Consumer,APAC
+109,Direct-to-Consumer,Europe
+110,Direct-to-Consumer,APAC
+111,Direct-to-Consumer,North America
+112,Retail Partner,North America
+113,Direct-to-Consumer,North America
+114,Marketplace,Europe
+115,Retail Partner,Europe
+116,Retail Partner,APAC
+117,Retail Partner,Europe
+118,Direct-to-Consumer,North America
+119,Retail Partner,North America
+120,Marketplace,Europe
+121,Direct-to-Consumer,APAC
+122,Direct-to-Consumer,Europe
+123,Direct-to-Consumer,APAC
+124,Retail Partner,APAC
+125,Direct-to-Consumer,APAC
+126,Retail Partner,Europe
+127,Marketplace,North America
+128,Direct-to-Consumer,Europe
+129,Retail Partner,North America
+130,Retail Partner,North America
+131,Retail Partner,Europe
+132,Direct-to-Consumer,Europe
+133,Direct-to-Consumer,APAC
+134,Direct-to-Consumer,North America
+135,Retail Partner,Europe
+136,Retail Partner,North America
+137,Retail Partner,Europe
+138,Marketplace,North America
+139,Direct-to-Consumer,Europe
+140,Retail Partner,North America
+141,Retail Partner,North America
+142,Direct-to-Consumer,APAC
+143,Direct-to-Consumer,North America
+144,Retail Partner,Europe
+145,Retail Partner,APAC
+146,Direct-to-Consumer,Europe
+147,Retail Partner,Europe
+148,Retail Partner,North America
+149,Retail Partner,North America
+150,Retail Partner,North America
+151,Direct-to-Consumer,Europe
+152,Direct-to-Consumer,North America
+153,Retail Partner,North America
+154,Retail Partner,Europe
+155,Direct-to-Consumer,Europe
+156,Direct-to-Consumer,North America
+157,Marketplace,Europe
+158,Retail Partner,Europe
+159,Retail Partner,Europe
+160,Direct-to-Consumer,North America
+161,Direct-to-Consumer,North America
+162,Direct-to-Consumer,APAC
+163,Direct-to-Consumer,North America
+164,Direct-to-Consumer,Europe
+165,Marketplace,APAC
+166,Direct-to-Consumer,North America
+167,Marketplace,North America
+168,Retail Partner,North America
+169,Marketplace,North America
+170,Direct-to-Consumer,North America
+171,Direct-to-Consumer,APAC
+172,Retail Partner,North America
+173,Retail Partner,North America
+174,Direct-to-Consumer,Europe
+175,Direct-to-Consumer,North America
+176,Retail Partner,Europe
+177,Direct-to-Consumer,Europe
+178,Retail Partner,North America
+179,Direct-to-Consumer,Europe
+180,Direct-to-Consumer,Europe
+181,Direct-to-Consumer,Europe
+182,Direct-to-Consumer,North America
+183,Direct-to-Consumer,Europe
+184,Direct-to-Consumer,APAC
+185,Direct-to-Consumer,North America
+186,Direct-to-Consumer,North America
+187,Direct-to-Consumer,Europe
+188,Retail Partner,North America
+189,Direct-to-Consumer,North America
+190,Retail Partner,North America
+191,Marketplace,Europe
+192,Retail Partner,Europe
+193,Retail Partner,North America
+194,Direct-to-Consumer,North America
+195,Direct-to-Consumer,North America
+196,Direct-to-Consumer,Europe
+197,Direct-to-Consumer,North America
+198,Direct-to-Consumer,North America
+199,Marketplace,North America
+200,Direct-to-Consumer,North America
+201,Direct-to-Consumer,North America
+202,Direct-to-Consumer,North America
+203,Direct-to-Consumer,Europe
+204,Direct-to-Consumer,Europe
+205,Direct-to-Consumer,North America
+206,Retail Partner,North America
+207,Marketplace,APAC
+208,Retail Partner,North America
+209,Retail Partner,Europe
+210,Retail Partner,North America
+211,Marketplace,APAC
+212,Direct-to-Consumer,North America
+213,Direct-to-Consumer,APAC
+214,Marketplace,APAC
+215,Retail Partner,Europe
+216,Retail Partner,Europe
+217,Marketplace,Europe
+218,Direct-to-Consumer,Europe
+219,Direct-to-Consumer,Europe
+220,Retail Partner,North America
+221,Marketplace,Europe
+222,Direct-to-Consumer,North America
+223,Direct-to-Consumer,North America
+224,Direct-to-Consumer,North America
+225,Marketplace,North America
+226,Marketplace,Europe
+227,Marketplace,North America
+228,Direct-to-Consumer,Europe
+229,Direct-to-Consumer,North America
+230,Retail Partner,Europe
+231,Direct-to-Consumer,North America
+232,Marketplace,North America
+233,Retail Partner,North America
+234,Retail Partner,North America
+235,Direct-to-Consumer,North America
+236,Retail Partner,APAC
+237,Direct-to-Consumer,North America
+238,Retail Partner,Europe
+239,Direct-to-Consumer,Europe
+240,Direct-to-Consumer,APAC
+241,Direct-to-Consumer,Europe
+242,Retail Partner,Europe
+243,Direct-to-Consumer,Europe
+244,Retail Partner,North America
+245,Direct-to-Consumer,APAC
+246,Retail Partner,North America
+247,Retail Partner,North America
+248,Direct-to-Consumer,APAC
+249,Direct-to-Consumer,North America
+250,Direct-to-Consumer,North America
+251,Direct-to-Consumer,North America
+252,Direct-to-Consumer,North America
+253,Direct-to-Consumer,North America
+254,Retail Partner,APAC
+255,Direct-to-Consumer,Europe
+256,Direct-to-Consumer,North America
+257,Direct-to-Consumer,APAC
+258,Direct-to-Consumer,APAC
+259,Direct-to-Consumer,Europe
+260,Marketplace,APAC
+261,Direct-to-Consumer,Europe
+262,Direct-to-Consumer,Europe
+263,Direct-to-Consumer,North America
+264,Retail Partner,North America
+265,Direct-to-Consumer,APAC
+266,Direct-to-Consumer,North America
+267,Direct-to-Consumer,North America
+268,Direct-to-Consumer,Europe
+269,Marketplace,Europe
+270,Retail Partner,North America
+271,Retail Partner,Europe
+272,Retail Partner,APAC
+273,Retail Partner,North America
+274,Retail Partner,North America
+275,Direct-to-Consumer,Europe
+276,Retail Partner,North America
+277,Direct-to-Consumer,Europe
+278,Direct-to-Consumer,North America
+279,Direct-to-Consumer,Europe
+280,Retail Partner,Europe
+281,Direct-to-Consumer,APAC
+282,Marketplace,North America
+283,Direct-to-Consumer,North America
+284,Retail Partner,APAC
+285,Direct-to-Consumer,North America
+286,Direct-to-Consumer,North America
+287,Marketplace,North America
+288,Direct-to-Consumer,North America
+289,Direct-to-Consumer,Europe
+290,Direct-to-Consumer,North America
+291,Direct-to-Consumer,APAC
+292,Retail Partner,North America
+293,Retail Partner,North America
+294,Retail Partner,North America
+295,Marketplace,North America
+296,Direct-to-Consumer,Europe
+297,Direct-to-Consumer,North America
+298,Direct-to-Consumer,North America
+299,Direct-to-Consumer,North America
+300,Direct-to-Consumer,North America
+301,Direct-to-Consumer,Europe
+302,Direct-to-Consumer,North America
+303,Direct-to-Consumer,Europe
+304,Direct-to-Consumer,North America
+305,Retail Partner,North America
+306,Marketplace,APAC
+307,Direct-to-Consumer,Europe
+308,Direct-to-Consumer,North America
+309,Direct-to-Consumer,Europe
+310,Marketplace,North America
+311,Retail Partner,North America
+312,Direct-to-Consumer,APAC
+313,Retail Partner,North America
+314,Marketplace,North America
+315,Direct-to-Consumer,North America
+316,Marketplace,North America
+317,Marketplace,Europe
+318,Direct-to-Consumer,Europe
+319,Direct-to-Consumer,Europe
+320,Retail Partner,Europe
+321,Marketplace,North America
+322,Retail Partner,North America
+323,Retail Partner,APAC
+324,Marketplace,North America
+325,Direct-to-Consumer,APAC
+326,Marketplace,North America
+327,Marketplace,North America
+328,Direct-to-Consumer,Europe
+329,Direct-to-Consumer,North America
+330,Direct-to-Consumer,North America
+331,Direct-to-Consumer,North America
+332,Retail Partner,Europe
+333,Retail Partner,APAC
+334,Direct-to-Consumer,North America
+335,Direct-to-Consumer,North America
+336,Retail Partner,North America
+337,Direct-to-Consumer,Europe
+338,Direct-to-Consumer,North America
+339,Retail Partner,Europe
+340,Direct-to-Consumer,Europe
+341,Direct-to-Consumer,North America
+342,Retail Partner,North America
+343,Direct-to-Consumer,Europe
+344,Retail Partner,North America
+345,Retail Partner,North America
+346,Marketplace,North America
+347,Direct-to-Consumer,North America
+348,Marketplace,North America
+349,Retail Partner,APAC
+350,Marketplace,North America
+351,Direct-to-Consumer,Europe
+352,Retail Partner,North America
+353,Direct-to-Consumer,North America
+354,Direct-to-Consumer,Europe
+355,Direct-to-Consumer,North America
+356,Direct-to-Consumer,North America
+357,Direct-to-Consumer,APAC
+358,Direct-to-Consumer,North America
+359,Retail Partner,North America
+360,Direct-to-Consumer,APAC
+361,Marketplace,Europe
+362,Direct-to-Consumer,North America
+363,Direct-to-Consumer,North America
+364,Direct-to-Consumer,North America
+365,Retail Partner,North America
+366,Direct-to-Consumer,APAC
+367,Direct-to-Consumer,North America
+368,Direct-to-Consumer,Europe
+369,Retail Partner,Europe
+370,Retail Partner,North America
+371,Direct-to-Consumer,Europe
+372,Marketplace,APAC
+373,Retail Partner,Europe
+374,Direct-to-Consumer,APAC
+375,Direct-to-Consumer,North America
+376,Retail Partner,APAC
+377,Retail Partner,North America
+378,Direct-to-Consumer,North America
+379,Marketplace,APAC
+380,Direct-to-Consumer,APAC
+381,Direct-to-Consumer,North America
+382,Direct-to-Consumer,North America
+383,Direct-to-Consumer,North America
+384,Retail Partner,Europe
+385,Marketplace,APAC
+386,Direct-to-Consumer,North America
+387,Marketplace,Europe
+388,Direct-to-Consumer,North America
+389,Marketplace,Europe
+390,Direct-to-Consumer,Europe
+391,Direct-to-Consumer,North America
+392,Marketplace,APAC
+393,Direct-to-Consumer,North America
+394,Direct-to-Consumer,APAC
+395,Retail Partner,Europe
+396,Retail Partner,North America
+397,Retail Partner,North America
+398,Retail Partner,North America
+399,Direct-to-Consumer,APAC
+400,Direct-to-Consumer,North America
