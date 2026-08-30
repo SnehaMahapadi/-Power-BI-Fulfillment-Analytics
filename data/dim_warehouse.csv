@@ -1,6 +1,6 @@
-warehouse_key,warehouse_name,region,country,capacity_units
-WH-01,Newark Distribution Center,North America,United States,50000
-WH-02,Dallas Fulfillment Hub,North America,United States,65000
-WH-03,Manchester Depot,Europe,United Kingdom,30000
-WH-04,Rotterdam Logistics Center,Europe,Netherlands,42000
-WH-05,Singapore Regional Hub,APAC,Singapore,28000
+warehouse_key,warehouse_name,region,country,capacity_units,latitude,longitude
+WH-01,Newark Distribution Center,North America,United States,50000,40.7357,-74.1724
+WH-02,Dallas Fulfillment Hub,North America,United States,65000,32.7767,-96.797
+WH-03,Manchester Depot,Europe,United Kingdom,30000,53.4808,-2.2426
+WH-04,Rotterdam Logistics Center,Europe,Netherlands,42000,51.9244,4.4777
+WH-05,Singapore Regional Hub,APAC,Singapore,28000,1.3521,103.8198
