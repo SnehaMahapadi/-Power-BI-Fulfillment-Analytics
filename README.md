@@ -1,7 +1,8 @@
 # E-commerce Fulfillment & Inventory Analytics (Power BI)
 
-**Live dashboard:** _add screenshots or a short walkthrough link here once built — see the publishing checklist in `docs/dashboard_spec.md`_
-
+**Live dashboard:** see the publishing checklist in `docs/dashboard_spec.md`_
+<img width="778" height="436" alt="Ecommerce_Fulfillment_Dashboard_Page1" src="https://github.com/user-attachments/assets/4951753f-7d8e-48b3-b0c4-718e5542a55a" />
+<img width="775" height="436" alt="Ecommerce_Fulfillment_Dashboard_Page2" src="https://github.com/user-attachments/assets/37c79f4e-f53f-44bb-a3cc-f65729fb5644" />
 ## Overview
 An operations analytics project answering a supply-chain question: which
 warehouses and product lines are causing fulfillment delays or partial
